@@ -1,0 +1,26 @@
+{
+  "name": "weathergpt",
+  "version": "1.0.0",
+  "description": "WeatherGPT — role-based conversational AI weather platform",
+  "private": true,
+  "author": "Ridaaa-Khan",
+  "homepage": "https://weathergpt-20-seven.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ridaaa-Khan/WeatherGPT2.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Ridaaa-Khan/WeatherGPT2/issues"
+  },
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "seed": "npm --prefix server run seed",
+    "build": "npm --prefix client run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}

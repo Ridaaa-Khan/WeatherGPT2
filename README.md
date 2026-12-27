@@ -287,4 +287,4 @@ Leave `VITE_API_URL` empty so the app uses same-origin `/api`, and proxy `/api` 
 
 ---
 
-Originally built in collaboration as part of a team project. Deployed and maintained here by ** Rida Khan**  for this submission, with handling the python CLI chatbot, meteorological and weather API integration and LLM tool calling. 
+Originally built in collaboration as part of a team project. Deployed and maintained here by Rida Khan  for this submission, with handling the python CLI chatbot, meteorological and weather API integration and LLM tool calling. 
